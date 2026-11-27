@@ -1,0 +1,24 @@
+region,placement,imps,spend_cny,actions,cpa_cny,cpa_vs_campaign,call
+anhui,FirstView,4823,3.06,28,0.109,0.58,scale
+jiangxi,FirstView,5523,3.15,27,0.117,0.62,scale
+hunan,FirstView,15758,8.51,71,0.12,0.63,scale
+liaoning,FirstView,4293,2.72,21,0.13,0.69,scale
+shanxi,FirstView,4337,2.84,20,0.142,0.75,scale
+beijing,FirstView,9951,7.13,30,0.238,1.26,"cut or bid down"
+shanghai,FirstView,7023,5.56,19,0.293,1.55,"cut or bid down"
+zhejiang,FirstView,20740,12.08,77,0.157,0.83,hold
+guangxi,FirstView,4028,2.54,16,0.159,0.84,hold
+shannxi,FirstView,3715,2.6,16,0.163,0.86,hold
+sichuan,FirstView,10667,6.57,39,0.169,0.89,hold
+hubei,FirstView,7666,4.78,28,0.171,0.9,hold
+fujian,FirstView,12188,7.77,44,0.177,0.93,hold
+shandong,FirstView,6757,4.61,26,0.177,0.94,hold
+guangdong,FirstView,46929,29.88,158,0.189,1.0,hold
+tianjin,FirstView,6648,4.18,22,0.19,1.01,hold
+hebei,FirstView,7681,4.96,26,0.191,1.01,hold
+jiangsu,FirstView,12256,7.99,41,0.195,1.03,hold
+henan,FirstView,7976,5.5,26,0.211,1.12,hold
+guizhou,FirstView,3812,2.24,12,0.187,0.99,"too small to call"
+chongqing,FirstView,4421,2.8,10,0.28,1.48,"too small to call"
+yunnan,FirstView,3549,2.84,8,0.355,1.88,"too small to call"
+guangdong,OtherView,4575,3.11,6,0.518,2.74,"too small to call"
